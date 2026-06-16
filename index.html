@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Demo | Pulse Health App</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #000000; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; font-family: 'Inter', sans-serif; }
+        .phone-frame { width: 375px; height: 812px; border: 16px solid #1f2937; border-radius: 40px; background: #1a1a1a; overflow: hidden; position: relative; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5); }
+        .notch { width: 140px; height: 28px; background: #1f2937; border-radius: 0 0 20px 20px; position: absolute; top: 0; left: 50%; transform: translateX(-50%); z-index: 10; }
+        .app-screen { padding: 2.5rem 1.5rem; color: #e2e8f0; display: flex; flex-direction: column; height: 100%; box-sizing: border-box; }
+        .top-status-bar { display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 1.5rem; color: #6b7280; }
+        .greeting { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.5rem; color: white; }
+        .current-status-label { font-size: 1rem; color: #94a3b8; margin-bottom: 1.5rem; }
+        .vitals-card { background: #1e293b; padding: 1.2rem; border-radius: 20px; margin-bottom: 1.2rem; display: flex; justify-content: space-between; align-items: center; border: 1px solid #334155; }
+        .vitals-card .label { font-size: 0.9rem; color: #94a3b8; }
+        .vitals-card .value { font-size: 1.6rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
+        .heart-rate .value { color: #f43f5e; animation: pulse 1.5s infinite ease-in-out; }
+        .sleep-quality .value { color: #6366f1; }
+        .quick-actions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 2rem; }
+        .action-btn { background: #1e293b; padding: 1rem; border-radius: 15px; text-align: center; color: white; font-size: 0.9rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; transition: background 0.3s ease; }
+        .action-btn:hover { background: #334155; }
+        .action-btn i { font-size: 1.5rem; color: var(--primary-color); }
+        .back-link-container { text-align: center; margin-top: auto; padding-top: 1.5rem; border-top: 1px solid #1e293b; }
+        .back-link { display: inline-block; color: #94a3b8; text-decoration: none; font-size: 0.9rem; transition: color 0.3s ease; }
+        .back-link:hover { color: var(--primary-color); }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+    </style>
+</head>
+<body>
+    <div class="phone-frame">
+        <div class="notch"></div>
+        <div class="app-screen">
+            <div class="top-status-bar">
+                <span>9:41 AM</span>
+                <span><i class="fas fa-signal"></i> <i class="fas fa-wifi"></i> 100%</span>
+            </div>
+            <div class="greeting">Good Morning, Andrew</div>
+            <div class="current-status-label">Your Current Health Status</div>
+
+            <div class="vitals-card heart-rate">
+                <div class="label">Heart Rate</div>
+                <div class="value"><i class="fas fa-heartbeat"></i> 72 BPM</div>
+            </div>
+            <div class="vitals-card sleep-quality">
+                <div class="label">Sleep Quality</div>
+                <div class="value"><i class="fas fa-moon"></i> 8h 12m</div>
+            </div>
+
+            <div class="quick-actions">
+                <div class="action-btn"><i class="fas fa-walking"></i> Steps</div>
+                <div class="action-btn"><i class="fas fa-apple-alt"></i> Nutrition</div>
+            </div>
+       <h2>NB: This project is quite just a comprehensive prototype of the full system thus it may not fully be responsive</h2>
+
+
+            <div class="back-link-container">
+                <a href="../project.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
